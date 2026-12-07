@@ -5,6 +5,7 @@ The entry price of 75 AI tools, in US dollars, each read on the vendor's own pri
 - Human-readable version: [https://www.neuralminute.com/ai-tool-pricing-index/](https://www.neuralminute.com/ai-tool-pricing-index/)
 - Data: [`data/ai-tool-pricing-index.json`](data/ai-tool-pricing-index.json) and [`data/ai-tool-pricing-index.csv`](data/ai-tool-pricing-index.csv)
 - Last update: 2026-12-07
+- DOI (all versions): [10.5281/zenodo.24944330](https://doi.org/10.5281/zenodo.24944330)
 
 ## What "entry price" means
 
