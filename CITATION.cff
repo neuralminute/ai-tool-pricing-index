@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "AI Tool Pricing Index"
+authors:
+  - name: "Neural Minute"
+    website: "https://www.neuralminute.com/"
+abstract: "The entry price of 75 AI tools in US dollars excluding tax, each read on the vendor's own pricing page and dated. JSON and CSV."
+license: CC-BY-4.0
+url: "https://www.neuralminute.com/ai-tool-pricing-index/"
+repository-code: "https://github.com/neuralminute/ai-tool-pricing-index"
+date-released: "2026-12-07"
+version: "2026.12.07"
+keywords:
+  - AI tools
+  - pricing
+  - SaaS
+  - open data
