@@ -1,0 +1,76 @@
+slug,tool,category,entry_price_usd,price_display,billing,review_url,vendor_pricing_url,checked_on
+character-ai,Character.AI,AI chatbots and companions,4.99,$4.99/mo,monthly,https://www.neuralminute.com/reviews/character-ai/,https://character.ai/plus,2026-10-30
+google-gemini,Google Gemini,AI chatbots and companions,4.99,$4.99/mo,monthly,https://www.neuralminute.com/reviews/google-gemini/,https://gemini.google/us/subscriptions/?hl=en,2026-11-15
+chatgpt,ChatGPT,AI chatbots and companions,8.0,$8/mo,monthly,https://www.neuralminute.com/reviews/chatgpt/,https://openai.com/chatgpt/pricing/,2026-11-13
+grok,Grok,AI chatbots and companions,8.0,$8/mo,monthly,https://www.neuralminute.com/reviews/grok/,https://x.ai/pricing,2026-10-30
+mistral-ai,Mistral AI,AI chatbots and companions,14.99,$14.99/mo,monthly,https://www.neuralminute.com/reviews/mistral-ai/,https://mistral.ai/pricing,2026-11-17
+perplexity,Perplexity,AI chatbots and companions,17.0,$17/mo,monthly,https://www.neuralminute.com/reviews/perplexity/,https://www.perplexity.ai/pro,2026-10-30
+perplexity-comet,Perplexity Comet,AI chatbots and companions,17.0,$17/mo,monthly,https://www.neuralminute.com/reviews/perplexity-comet/,https://www.perplexity.ai/hub/pricing,2026-11-11
+perplexity-computer,Perplexity Computer,AI chatbots and companions,17.0,$17/mo,monthly,https://www.neuralminute.com/reviews/perplexity-computer/,https://www.perplexity.ai/pro,2026-11-12
+perplexity-pro,Perplexity Pro,AI chatbots and companions,17.0,$17/mo,monthly,https://www.neuralminute.com/reviews/perplexity-pro/,https://www.perplexity.ai/pro,2026-11-12
+kimi,Kimi,AI chatbots and companions,19.0,$19/mo,monthly,https://www.neuralminute.com/reviews/kimi/,https://www.kimi.com/membership/pricing,2026-11-05
+claude,Claude,AI chatbots and companions,20.0,$20/mo,monthly,https://www.neuralminute.com/reviews/claude/,https://claude.com/pricing,2026-11-15
+deepseek,DeepSeek,AI chatbots and companions,,$0.003/mo,usage,https://www.neuralminute.com/reviews/deepseek/,https://api-docs.deepseek.com/quick_start/pricing,2026-10-30
+qwen,Qwen,AI chatbots and companions,,$0.15 per million input tokens,usage,https://www.neuralminute.com/reviews/qwen/,https://www.alibabacloud.com/help/en/model-studio/model-pricing,2026-11-17
+grok-imagine,Grok Imagine,AI video,8.0,$8/mo,monthly,https://www.neuralminute.com/reviews/grok-imagine/,https://x.ai/pricing,2026-11-11
+zeemo,Zeemo,AI video,9.99,$9.99/mo,monthly,https://www.neuralminute.com/reviews/zeemo/,https://zeemo.ai/pricing,2026-11-26
+midjourney,Midjourney,AI video,10.0,$10/mo,monthly,https://www.neuralminute.com/reviews/midjourney/,https://www.midjourney.com/pricing,2026-11-17
+higgsfield,Higgsfield AI,AI video,19.0,$19/mo,monthly,https://www.neuralminute.com/reviews/higgsfield/,https://higgsfield.ai/pricing,2026-11-25
+klap,Klap,AI video,29.0,$29/mo,monthly,https://www.neuralminute.com/reviews/klap/,https://klap.app/pricing,2026-11-26
+reflare,Reflare,AI video,49.0,$49/mo,monthly,https://www.neuralminute.com/reviews/reflare/,https://reflare.io/pricing,2026-12-05
+virlo,Virlo,AI video,49.0,$49/mo,monthly,https://www.neuralminute.com/reviews/virlo/,https://virlo.ai/pricing,2026-11-26
+veo-3,Veo 3,AI video,,$0.40/s,usage,https://www.neuralminute.com/reviews/veo-3/,https://cloud.google.com/vertex-ai/generative-ai/pricing,2026-11-30
+pipiads,Pipiads,Ad spy and ecommerce intel,24.5,"$24.5/mo (Q4 offer, yearly, to Dec 31)",monthly,https://www.neuralminute.com/reviews/pipiads/,https://www.pipiads.com/pricing,2026-12-01
+dropship-io,Dropship.io,Ad spy and ecommerce intel,26.0,$26/mo,monthly,https://www.neuralminute.com/reviews/dropship-io/,https://www.dropship.io/pricing,2026-11-24
+ppspy,PPSPY,Ad spy and ecommerce intel,39.0,$39/mo,monthly,https://www.neuralminute.com/reviews/ppspy/,https://www.ppspy.com/rank,2026-10-29
+minea,Minea,Ad spy and ecommerce intel,49.0,$49/mo,monthly,https://www.neuralminute.com/reviews/minea/,https://www.minea.com/pricing,2026-10-29
+trendtrack,TrendTrack,Ad spy and ecommerce intel,49.0,$49/mo,monthly,https://www.neuralminute.com/reviews/trendtrack/,https://trendtrack.io/pricing,2026-11-24
+winning-hunter,Winning Hunter,Ad spy and ecommerce intel,49.0,$49/mo,monthly,https://www.neuralminute.com/reviews/winning-hunter/,https://app.winninghunter.com/pricing,2026-11-24
+sell-the-trend,Sell The Trend,Ad spy and ecommerce intel,49.97,$49.97/mo,monthly,https://www.neuralminute.com/reviews/sell-the-trend/,https://www.sellthetrend.com/pricing,2026-11-24
+brandsearch,BrandSearch,Ad spy and ecommerce intel,63.0,$63/mo,monthly,https://www.neuralminute.com/reviews/brandsearch/,https://brandsearch.co/pricing,2026-11-24
+adheart,Adheart,Ad spy and ecommerce intel,69.0,$69/mo,monthly,https://www.neuralminute.com/reviews/adheart/,https://adheart.me/en/pricing,2026-10-29
+bigspy,BigSpy,Ad spy and ecommerce intel,69.0,$69/mo,monthly,https://www.neuralminute.com/reviews/bigspy/,https://bigspy.com/pricing,2026-10-29
+poweradspy,PowerAdSpy,Ad spy and ecommerce intel,69.0,$69/mo,monthly,https://www.neuralminute.com/reviews/poweradspy/,https://poweradspy.com/pricing/,2026-10-29
+adspy,AdSpy,Ad spy and ecommerce intel,149.0,$149/mo,monthly,https://www.neuralminute.com/reviews/adspy/,https://www.adspy.com/,2026-10-29
+koala-inspector,Koala Inspector,Ad spy and ecommerce intel,,Free,free,https://www.neuralminute.com/reviews/koala-inspector/,https://koala-apps.io/pricing/,2026-11-24
+shophunter,Shophunter,Ad spy and ecommerce intel,,No public price,none,https://www.neuralminute.com/reviews/shophunter/,,
+cursor,Cursor,Build and data,8.0,$8/mo,monthly,https://www.neuralminute.com/reviews/cursor/,https://cursor.com/pricing,2026-11-04
+cursor-cli,Cursor CLI,Build and data,8.0,$8/mo,monthly,https://www.neuralminute.com/reviews/cursor-cli/,https://cursor.com/pricing,2026-11-12
+grok-build,Grok Build,Build and data,8.0,$8/mo,monthly,https://www.neuralminute.com/reviews/grok-build/,https://x.ai/pricing,2026-11-13
+gamma,Gamma,Build and data,9.0,$9/mo,monthly,https://www.neuralminute.com/reviews/gamma/,https://gamma.app/pricing,2026-11-08
+framer,Framer,Build and data,15.0,$15/mo,monthly,https://www.neuralminute.com/reviews/framer/,https://www.framer.com/pricing/,2026-11-08
+kimi-code,Kimi Code,Build and data,19.0,$19/mo,monthly,https://www.neuralminute.com/reviews/kimi-code/,https://www.kimi.com/membership/pricing,2026-11-13
+base44,Base44,Build and data,20.0,$20/mo,monthly,https://www.neuralminute.com/reviews/base44/,https://base44.com/pricing,2026-11-05
+claude-code,Claude Code,Build and data,20.0,$20/mo,monthly,https://www.neuralminute.com/reviews/claude-code/,https://claude.com/pricing,2026-11-16
+claude-design,Claude Design,Build and data,20.0,$20/mo,monthly,https://www.neuralminute.com/reviews/claude-design/,https://claude.com/pricing,2026-11-04
+context-dev,Context.dev,Build and data,20.0,$20/mo,monthly,https://www.neuralminute.com/reviews/context-dev/,https://www.context.dev/pricing,2026-11-26
+devin,Devin,Build and data,20.0,$20/mo,monthly,https://www.neuralminute.com/reviews/devin/,https://devin.ai/pricing,2026-11-18
+emergent,Emergent,Build and data,20.0,$20/mo,monthly,https://www.neuralminute.com/reviews/emergent/,https://emergent.sh/pricing,2026-11-26
+windsurf,Windsurf,Build and data,20.0,$20/mo,monthly,https://www.neuralminute.com/reviews/windsurf/,https://devin.ai/pricing,2026-11-10
+lovable,Lovable,Build and data,25.0,$25/mo,monthly,https://www.neuralminute.com/reviews/lovable/,https://lovable.dev/pricing,2026-11-06
+uxmagic,UXMagic,Build and data,35.0,$35/mo,monthly,https://www.neuralminute.com/reviews/uxmagic/,https://uxmagic.ai/pricing,2026-11-26
+agentik,Agentik,Build and data,,"$0 free, then pay per call",usage,https://www.neuralminute.com/reviews/agentik/,https://www.agentik.cc/pricing,2026-11-26
+cline,Cline,Build and data,,$0/mo,free,https://www.neuralminute.com/reviews/cline/,https://cline.bot/pricing,2026-11-16
+google-ai-studio,Google AI Studio,Build and data,,$0.10/1M input tokens,usage,https://www.neuralminute.com/reviews/google-ai-studio/,https://ai.google.dev/pricing,2026-11-03
+nano-banana,Nano Banana,Build and data,,$0.0336/per 1K image,usage,https://www.neuralminute.com/reviews/nano-banana/,https://ai.google.dev/pricing,2026-11-04
+claid-ai,Claid AI,E-commerce,15.0,$15/mo,monthly,https://www.neuralminute.com/reviews/claid-ai/,https://claid.ai/pricing,2026-11-26
+autods,AutoDS,E-commerce,26.9,$26.90/mo,monthly,https://www.neuralminute.com/reviews/autods/,https://www.autods.com/pricing/,2026-11-07
+koala-ai,Koala AI,SEO and content,25.0,$25/mo,monthly,https://www.neuralminute.com/reviews/koala-ai/,https://koala.sh/pricing,2026-11-26
+sellio-chat,Sellio,Sales and support,20.0,$20/mo,monthly,https://www.neuralminute.com/reviews/sellio-chat/,https://sellio.chat/pricing,2026-11-30
+flodesk,Flodesk,Sales and support,46.0,$46/mo,monthly,https://www.neuralminute.com/reviews/flodesk/,https://flodesk.com/pricing,2026-11-30
+gojiberry-ai,Gojiberry AI,Sales and support,99.0,$99/mo,monthly,https://www.neuralminute.com/reviews/gojiberry-ai/,https://gojiberry.ai,2026-11-25
+zernio,Zernio,Social media,6.0,$6/mo,monthly,https://www.neuralminute.com/reviews/zernio/,https://zernio.com/pricing,2026-11-26
+metricool,Metricool,Social media,25.0,$25/mo,monthly,https://www.neuralminute.com/reviews/metricool/,https://metricool.com/pricing/,2026-11-07
+blotato,Blotato,Social media,29.0,$29/mo,monthly,https://www.neuralminute.com/reviews/blotato/,https://www.blotato.com/pricing,2026-11-26
+postiz,Postiz,Social media,29.0,$29/mo,monthly,https://www.neuralminute.com/reviews/postiz/,https://postiz.com/pricing,2026-11-26
+notebooklm,NotebookLM,Study and learning,4.99,$4.99/mo,monthly,https://www.neuralminute.com/reviews/notebooklm/,https://gemini.google/us/subscriptions/?hl=en,2026-11-02
+gptzero,GPTZero,Study and learning,23.99,$23.99/mo,monthly,https://www.neuralminute.com/reviews/gptzero/,https://gptzero.me/pricing,2026-11-09
+mindgrasp,Mindgrasp,Study and learning,,no published price,none,https://www.neuralminute.com/reviews/mindgrasp/,,
+clickup,ClickUp,Voice and productivity,12.0,$12/mo,monthly,https://www.neuralminute.com/reviews/clickup/,https://clickup.com/pricing,2026-11-06
+wispr-flow,Wispr Flow,Voice and productivity,15.0,$15/user/mo,monthly,https://www.neuralminute.com/reviews/wispr-flow/,https://wisprflow.ai/pricing,2026-11-07
+otter-ai,Otter.ai,Voice and productivity,16.99,$16.99/user/mo,monthly,https://www.neuralminute.com/reviews/otter-ai/,https://otter.ai/pricing,2026-11-18
+plaud,Plaud,Voice and productivity,17.99,$17.99/mo,monthly,https://www.neuralminute.com/reviews/plaud/,https://www.plaud.ai/pages/plaud-ai-plan-pricing,2026-11-06
+bluedot,Bluedot,Voice and productivity,18.0,$18/mo,monthly,https://www.neuralminute.com/reviews/bluedot/,https://www.bluedothq.com/pricing,2026-11-26
+fireflies-ai,Fireflies.ai,Voice and productivity,18.0,$18/seat/mo,monthly,https://www.neuralminute.com/reviews/fireflies-ai/,https://fireflies.ai/pricing,2026-11-26
+n8n,n8n,Voice and productivity,24.0,$24/mo,monthly,https://www.neuralminute.com/reviews/n8n/,https://n8n.io/pricing/,2026-11-08
+immersive-translate,Immersive Translate,Voice and productivity,,$9.99/mo billed yearly,yearly,https://www.neuralminute.com/reviews/immersive-translate/,https://immersivetranslate.com/pricing/,2026-12-07
